@@ -1,5 +1,5 @@
 {% set name = "gliner" %}
-{% set version = "0.2.25" %}
+{% set version = "0.2.28" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/gliner-{{ version }}.tar.gz
-  sha256: ac5a8c7e4f17f837969e3594f2bf95dc05ba05a01780a16f79d5d443b3b0b98f
+  sha256: b1637afb5cf4235fc871f1e21498831775b7bd19cefbda6dc5fe08ee88cb07a0
 
 build:
   noarch: python
